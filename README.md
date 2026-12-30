@@ -2,8 +2,6 @@
 
 Aplikasi pencatat penjualan dan pengeluaran untuk toko kecil. Fitur dasarnya gratis, dan tetap bisa dipakai tanpa internet. Sebelumnya bernama Dimsum Dashboard.
 
-> **Saat ini:** Windows sudah versi 1.6.0 (Kasir Dashboard). Android masih versi lama, Dimsum Dashboard 1.5.0, yang belum punya fitur berbayar. Jangan bayar lisensi untuk HP dulu.
-
 ## Unduh
 
 - **[Unduh untuk Windows](https://github.com/andifatwa/dimsum-dashboard-download/raw/main/Dimsum-Dashboard-Windows.exe)** (Windows 11, 64-bit)
